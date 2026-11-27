@@ -104,7 +104,7 @@ motto: "Write clean code, solve real problems, and ship consistently."
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=KaranRaval636&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=61afef&icon_color=61afef&text_color=c9d1d9" alt="Karan's GitHub Stats" height="175" />
+        <img src="https://github-readme-stats.vercel.app/api?username=KaranRaval636&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=61afef&icon_color=61afef&text_color=c9d1d9&include_all_commits=true" alt="Karan's GitHub Stats" height="175" />
       </td>
       <td>
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranRaval636&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=61afef&text_color=c9d1d9" alt="Top Languages" height="175" />
@@ -113,6 +113,12 @@ motto: "Write clean code, solve real problems, and ship consistently."
     <tr>
       <td colspan="2" align="center">
         <img src="https://github-readme-streak-stats.herokuapp.com/?user=KaranRaval636&theme=tokyonight&hide_border=true&background=0d1117&ring=61afef&fire=61afef&currStreakLabel=61afef" alt="GitHub Streak" width="95%" />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <!-- Interactive sleek commit activity wave graph -->
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=KaranRaval636&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" alt="Activity Graph" width="95%" />
       </td>
     </tr>
   </table>
