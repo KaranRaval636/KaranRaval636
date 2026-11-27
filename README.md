@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,24&height=200&section=header&text=Karan%20Raval&fontSize=46&fontAlignY=38&fontColor=ffffff&desc=Full-Stack%20%26%20Software%20Engineer%20%7C%20Building%20Impactful%20Products&descAlignY=60&descSize=18&descColor=c9d1d9" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,24&height=200&section=header&text=Karan%20Raval&fontSize=46&fontAlignY=38&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%7C%20Building%20Impactful%20Products&descAlignY=60&descSize=18&descColor=c9d1d9" width="100%" alt="Header Banner" />
 
   <!-- Animated Typing Headline -->
   <a href="https://github.com/KaranRaval636">
